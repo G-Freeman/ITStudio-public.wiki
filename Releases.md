@@ -2,7 +2,7 @@
 
 ![Реальный редактор ITStudio: текущий интерфейс правки меша](https://raw.githubusercontent.com/wiki/G-Freeman/ITStudio-public/assets/editor.webp)
 
-Web, Windows, Linux и Android — настроенные цели сборки редактора. Проверяйте актуальную доступность на [странице редактора](https://cat-lab.ru/) и в [публичных выпусках](https://github.com/G-Freeman/ITStudio-public/releases). Наличие цели сборки не означает наличия готовой установки.
+Последние опубликованные версии по постоянным адресам Web-редактора: [Web](https://cat-lab.ru/), [Windows ZIP](https://cat-lab.ru/downloads/ITStudio-Windows.zip), [Linux TAR.GZ](https://cat-lab.ru/downloads/ITStudio-Linux.tar.gz), [Android APK](https://cat-lab.ru/downloads/ITStudio-Android.apk). Файлы обновляются после успешной выкладки соответствующей платформы. См. также [публичные выпуски](https://github.com/G-Freeman/ITStudio-public/releases).
 
 Автоматические архивы GitHub **Source code (zip / tar.gz)** относятся к публичному сайту и документации, а не к установщику редактора.
 

@@ -13,3 +13,5 @@
 Подсказки текущей сборки — основной ориентир для горячих клавиш и доступных команд.
 
 [Работа в редакторе](https://github.com/G-Freeman/ITStudio-public/wiki/Editor) · [Материалы](https://github.com/G-Freeman/ITStudio-public/wiki/Materials)
+
+[Моделирование по сплайнам и копии вдоль пути](https://github.com/G-Freeman/ITStudio-public/wiki/Splines)

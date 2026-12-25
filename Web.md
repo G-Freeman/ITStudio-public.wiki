@@ -10,3 +10,5 @@
 Web-экспорт формирует реальные веб-страницы, а не только изображения. Проверяйте адаптивность результата.
 
 [Публикация проектов](https://github.com/G-Freeman/ITStudio-public/wiki/Publishing)
+
+[Визуальные инструменты и Flex-раскладка](https://github.com/G-Freeman/ITStudio-public/wiki/Visual-tools)

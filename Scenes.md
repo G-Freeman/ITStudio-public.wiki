@@ -2,6 +2,8 @@
 
 ![City: персонаж в ночном городе во время Play](https://raw.githubusercontent.com/wiki/G-Freeman/ITStudio-public/assets/city.webp)
 
+![City с общего ракурса редакторской камеры: город, транспорт и библиотека](https://raw.githubusercontent.com/wiki/G-Freeman/ITStudio-public/assets/city-overview.webp)
+
 В разделе «Официальные» можно изучать самостоятельные сцены:
 
 - **City** — город со станциями, транспортом, персонажем, залами графов и материалов.
@@ -16,3 +18,5 @@
 Изучайте механизм, графы, движение и физические взаимодействия на копии сцены.
 
 [Графы поведения](https://github.com/G-Freeman/ITStudio-public/wiki/Logic) · [Материалы](https://github.com/G-Freeman/ITStudio-public/wiki/Materials)
+
+[Физические механизмы](https://github.com/G-Freeman/ITStudio-public/wiki/Physics) · [Сплайны и маршруты](https://github.com/G-Freeman/ITStudio-public/wiki/Splines)
