@@ -1,49 +1,22 @@
-# ITStudio
+# ITStudio — руководство
 
-![ITStudio — от формы к пространству](https://raw.githubusercontent.com/wiki/G-Freeman/ITStudio-public/assets/hero.png)
+![Рабочая область ITStudio с активной правкой меша, деревом, инспектором и библиотекой](https://raw.githubusercontent.com/wiki/G-Freeman/ITStudio-public/assets/editor.webp)
 
-**Редактор 2D и 3D для интерфейсов, сцен и интерактивных прототипов.**
+ITStudio объединяет 3D-моделирование, материалы, визуальное программирование, интерфейсы, интерактивные сцены и публикацию проектов.
 
-Собирайте визуальную композицию, настраивайте объекты и проверяйте идеи в действии. Проекты хранятся в ваших папках; Git можно подключить по необходимости.
+[Сайт проекта](https://g-freeman.github.io/ITStudio-public/) · [Руководство на сайте](https://g-freeman.github.io/ITStudio-public/guide.html) · [Открыть Web-редактор](https://cat-lab.ru/)
 
-[Первые шаги](https://github.com/G-Freeman/ITStudio-public/wiki/Getting-started) · [Работа в редакторе](https://github.com/G-Freeman/ITStudio-public/wiki/Editor) · [Проекты и копии](https://github.com/G-Freeman/ITStudio-public/wiki/Projects-and-backups) · [Выпуски](https://github.com/G-Freeman/ITStudio-public/wiki/Releases)
+## Разделы
 
-## Что можно создавать
+- [Первые шаги](https://github.com/G-Freeman/ITStudio-public/wiki/Getting-started) — рабочая папка, проект и демонстрационные сцены.
+- [Работа в редакторе](https://github.com/G-Freeman/ITStudio-public/wiki/Editor) — рабочая область, свойства, библиотека и навигация.
+- [3D-моделирование](https://github.com/G-Freeman/ITStudio-public/wiki/Modeling) — вершины, рёбра, грани и операции.
+- [Графы материалов](https://github.com/G-Freeman/ITStudio-public/wiki/Materials) — свойства поверхности и узлы.
+- [Графы поведения](https://github.com/G-Freeman/ITStudio-public/wiki/Logic) — классы, события, переменные и функции.
+- [Демонстрационные сцены](https://github.com/G-Freeman/ITStudio-public/wiki/Scenes) — City, Logic, Materials, персонажи, транспорт и Play.
+- [Интерфейсы и Web](https://github.com/G-Freeman/ITStudio-public/wiki/Web) — адаптивные страницы и экспорт.
+- [Проекты и резервные копии](https://github.com/G-Freeman/ITStudio-public/wiki/Projects-and-backups) — сохранение и история.
+- [Публикация проектов](https://github.com/G-Freeman/ITStudio-public/wiki/Publishing) — сборка и проверка результата.
+- [Выпуски и обновления](https://github.com/G-Freeman/ITStudio-public/wiki/Releases) — доступность и установка редактора.
 
-| Направление | Возможности |
-| --- | --- |
-| **Интерфейсы и макеты** | Страницы, фреймы, текст, изображения и векторные формы. Размеры, вложенность, ограничения и компоновка. |
-| **3D-сцены** | Композиции из объектов и базовых мешей, камеры, точные трансформации, виды и проекции. |
-| **Интерактивные прототипы** | Компоненты, механизмы, ограничения, префабы и запуск сцены для проверки поведения. |
-
-## Рабочая среда
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wiki/G-Freeman/ITStudio-public/assets/editor-light.png">
-  <img src="https://raw.githubusercontent.com/wiki/G-Freeman/ITStudio-public/assets/editor-dark.png" alt="Реальный интерфейс ITStudio: сцена Form Lab, палитра объектов, иерархия, инспектор и кубик навигации" width="100%">
-</picture>
-
-*Реальный интерфейс редактора. Form Lab — демонстрационная сцена из базовых объектов. Обложка выше — концептуальная иллюстрация, а не пример рендера ITStudio.*
-
-- **Понятная структура.** Каталог создания, дерево объектов и свойства рядом со сценой.
-- **Точность.** Сетка, привязки, поля трансформаций и переключение видов.
-- **Свобода пробовать.** Undo / Redo и история действий; префабы для повторного использования.
-- **Удобная навигация.** Кубик вращает 3D-вид, а в 2D переключает плоскости и позволяет сдвигать рабочую область.
-- **Сохранение под контролем.** Файлы, локальные коммиты и подключение к GitHub показывают разные состояния проекта.
-- **Две темы.** Светлая и тёмная среда с согласованными обозначениями.
-
-AI-чат с собственным ключом OpenRouter и совместная работа зависят от настройки подключений в выбранной сборке. Для обычного локального редактирования эти функции необязательны.
-
-## С чего начать
-
-1. Посмотрите [доступность выпусков](https://github.com/G-Freeman/ITStudio-public/wiki/Releases) и требования к запуску.
-2. Пройдите [первые шаги](https://github.com/G-Freeman/ITStudio-public/wiki/Getting-started): папка → проект → объект → свойства.
-3. Узнайте, [чем сохранение файлов отличается от коммита и Push](https://github.com/G-Freeman/ITStudio-public/wiki/Projects-and-backups).
-
-## Направление развития
-
-ITStudio развивается как единая среда для плоского дизайна, пространственной композиции и поведения объектов. Приоритеты — понятное управление, надёжное сохранение и быстродействие.
-
-Проект находится в активной разработке. Наличие функции в руководстве не означает, что она входит в каждую сборку: проверяйте описание конкретного выпуска.
-
-[Открыть сайт проекта](https://g-freeman.github.io/ITStudio-public/) · [Публичные выпуски](https://github.com/G-Freeman/ITStudio-public/releases) · [Сообщить об ошибке](https://github.com/G-Freeman/ITStudio-public/issues)
+Интерфейс развивается; отдельные команды и доступность целей зависят от сборки.
